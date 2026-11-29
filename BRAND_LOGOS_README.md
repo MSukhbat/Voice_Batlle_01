@@ -1,0 +1,1 @@
+Brand logos now use Simple Icons remote SVG CDN, not LoremFlickr. Existing LoremFlickr logo entries in IndexedDB migrate automatically while manually edited URLs are preserved. URLs are not network-verified; CDN access and icon availability vary. Other categories still have old placeholder URLs.

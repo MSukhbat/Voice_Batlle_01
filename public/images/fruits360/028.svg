@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Broccoli</title>
+  <desc id="desc">A green broccoli illustration on a light background.</desc>
+  <rect width="320" height="320" rx="32" fill="#f6fbf3"/>
+  <path d="M131 258c6-37 10-75 5-111h48c-5 36-1 74 5 111z" fill="#78a832"/>
+  <path d="M149 258c5-38 7-74 4-111h17c-3 37-1 73 4 111z" fill="#9ac94c"/>
+  <g fill="#3e7d28">
+    <circle cx="99" cy="136" r="48"/><circle cx="137" cy="102" r="54"/>
+    <circle cx="187" cy="105" r="57"/><circle cx="225" cy="140" r="48"/>
+    <circle cx="163" cy="150" r="68"/>
+  </g>
+  <g fill="#5d9d32">
+    <circle cx="104" cy="128" r="30"/><circle cx="141" cy="92" r="34"/>
+    <circle cx="189" cy="96" r="35"/><circle cx="218" cy="132" r="29"/>
+    <circle cx="164" cy="142" r="44"/>
+  </g>
+  <path d="M95 178c19-18 43-29 69-29s51 11 69 29c-13 7-24 12-34 15-24 7-49 7-73 0-10-3-21-8-31-15z" fill="#377422"/>
+  <path d="M139 180l25-25 26 25-8 22h-35z" fill="#86b83b"/>
+</svg>

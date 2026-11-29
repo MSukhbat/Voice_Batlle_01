@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Lime</title>
+  <desc id="desc">A sliced green lime illustration on a light background.</desc>
+  <rect width="320" height="320" rx="32" fill="#f5fbef"/>
+  <circle cx="160" cy="164" r="111" fill="#4e932d"/>
+  <circle cx="160" cy="164" r="96" fill="#a7d652"/>
+  <circle cx="160" cy="164" r="80" fill="#e8f7ac"/>
+  <circle cx="160" cy="164" r="18" fill="#fbffe0"/>
+  <g fill="#c8e979" stroke="#79ad3e" stroke-width="3">
+    <path d="M154 145 115 91q43-18 69-4l-18 61z"/>
+    <path d="m178 150 52-42q29 38 15 69l-61-18z"/>
+    <path d="m175 177 42 52q-38 29-69 15l18-61z"/>
+    <path d="m145 178-52 42q-29-38-15-69l61 18z"/>
+  </g>
+  <circle cx="160" cy="164" r="7" fill="#faffd5"/>
+  <path d="M81 94c22-25 54-41 89-43" fill="none" stroke="#7eb943" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+</svg>

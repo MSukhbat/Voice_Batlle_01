@@ -1,0 +1,84 @@
+.arena-lobby {
+  background: #121d2e;
+  border: 1px solid #29364b;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 18px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+.arena-lobby h2,
+.arena-lobby h3 {
+  width: 100%;
+  margin: 0;
+  color: #a8f36b;
+}
+.arena-lobby label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #9ba9bd;
+  font-size: 13px;
+}
+.arena-lobby input,
+.arena-join input {
+  background: #091525;
+  border: 1px solid #3a5268;
+  border-radius: 8px;
+  color: #fff;
+  padding: 12px;
+  min-width: 160px;
+}
+.arena-lobby button,
+.arena-room button {
+  background: #a8f36b;
+  color: #0d1725;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.arena-lobby button:disabled,
+.tank-commands button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.arena-join {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.arena-lobby p {
+  width: 100%;
+  color: #9ba9bd;
+  font-size: 13px;
+  margin: 0;
+}
+.arena-room {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+  background: #121d2e;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+.arena-room strong {
+  color: #a8f36b;
+  letter-spacing: 2px;
+}
+.arena-room span {
+  margin-left: auto;
+  font-size: 12px;
+  color: #9ba9bd;
+}
+.arena-error {
+  padding: 12px;
+  background: #482631;
+  color: #ffb4b4;
+  border-radius: 8px;
+}
